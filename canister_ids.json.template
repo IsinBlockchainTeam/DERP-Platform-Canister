@@ -1,0 +1,5 @@
+{
+  "dlterp-platform": {
+    "${DFX_NETWORK}": "${ICP_COMPANY_CANISTER_ID}"
+  }
+}

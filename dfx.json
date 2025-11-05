@@ -1,23 +1,16 @@
 {
+    "$schema": "https://internetcomputer.org/assets/files/dfx-json-schema-650beafb3d640d946b677cf0acc5a0e9.json",
     "canisters": {
         "dlterp-platform": {
             "type": "azle",
             "main": "src/controllers/index.ts",
             "declarations": {
-                "output": "declarations/entity_manager",
+                "output": "src/declarations/dlterp-platform",
                 "node_compatibility": true
-            }
-        },
-        "internet_identity": {
-            "type": "custom",
-            "candid": "https://github.com/dfinity/internet-identity/releases/latest/download/internet_identity.did",
-            "wasm": "https://github.com/dfinity/internet-identity/releases/latest/download/internet_identity_dev.wasm.gz",
-            "declarations": {
-                "output": "declarations/internet_identity",
-                "node_compatibility": true
+            },
+            "custom": {
+                "experimental": true
             }
         }
-    },
-    "output_env_file": ".env",
-    "version": 1
+    }
 }

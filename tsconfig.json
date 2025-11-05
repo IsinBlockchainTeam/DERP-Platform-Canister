@@ -1,12 +1,20 @@
 {
     "compilerOptions": {
         "strict": true,
+        "strictNullChecks": true,
         "target": "ES2020",
         "module": "ES2020",
         "moduleResolution": "node",
         "allowJs": true,
-        "outDir": "HACK_BECAUSE_OF_ALLOW_JS",
-        "resolveJsonModule": true,
-        "esModuleInterop": true
-    }
+        "checkJs": false,
+        "outDir": "HACK_BECAUSE_OF_ALLOW_JS"
+    },
+    "include": [
+        "src/**/*"
+    ],
+    "exclude": [
+        "./src/index.ts",
+        "./src/clients/**/*",
+        "scripts"
+    ]
 }
